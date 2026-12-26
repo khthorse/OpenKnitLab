@@ -1,0 +1,10 @@
+/reference/
+/starter/
+*.zip
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.blend1
+/logs/
+/work/

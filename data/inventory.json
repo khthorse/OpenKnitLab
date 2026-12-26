@@ -1,0 +1,542 @@
+[
+  {
+    "file": "frame-bolt-front.stl",
+    "dimensions_mm": [
+      21.077,
+      24.325,
+      55.356
+    ],
+    "triangles": 2072
+  },
+  {
+    "file": "frame-bolt-back.stl",
+    "dimensions_mm": [
+      26.261,
+      26.261,
+      72.177
+    ],
+    "triangles": 2768
+  },
+  {
+    "file": "frame-nut.stl",
+    "dimensions_mm": [
+      22.126,
+      19.162,
+      9.581
+    ],
+    "triangles": 2574
+  },
+  {
+    "file": "frame-washer.stl",
+    "dimensions_mm": [
+      24.156,
+      24.156,
+      1.725
+    ],
+    "triangles": 800
+  },
+  {
+    "file": "ribber-shaft-collar.stl",
+    "dimensions_mm": [
+      22.197,
+      22.211,
+      12.7
+    ],
+    "triangles": 768
+  },
+  {
+    "file": "ribber-arm.stl",
+    "dimensions_mm": [
+      167.211,
+      49.185,
+      15.875
+    ],
+    "triangles": 2188
+  },
+  {
+    "file": "ribber-tappet.stl",
+    "dimensions_mm": [
+      74.778,
+      85.015,
+      8.89
+    ],
+    "triangles": 2936
+  },
+  {
+    "file": "collar.stl",
+    "dimensions_mm": [
+      137.192,
+      160.805,
+      55.195
+    ],
+    "triangles": 6844
+  },
+  {
+    "file": "collar-gear.stl",
+    "dimensions_mm": [
+      162.051,
+      162.051,
+      9.271
+    ],
+    "triangles": 17872
+  },
+  {
+    "file": "collar-gear-spacer.stl",
+    "dimensions_mm": [
+      126.129,
+      126.074,
+      9.525
+    ],
+    "triangles": 1640
+  },
+  {
+    "file": "cylinder-riser-8mm.stl",
+    "dimensions_mm": [
+      109.973,
+      109.984,
+      0.8
+    ],
+    "triangles": 1572
+  },
+  {
+    "file": "collar-tension-cam.stl",
+    "dimensions_mm": [
+      81.252,
+      18.955,
+      35.903
+    ],
+    "triangles": 1884
+  },
+  {
+    "file": "collar-tension-cam-bolt-holder.stl",
+    "dimensions_mm": [
+      7.694,
+      18.935,
+      16.286
+    ],
+    "triangles": 2440
+  },
+  {
+    "file": "collar-needle-lift-cam-b.stl",
+    "dimensions_mm": [
+      48.154,
+      36.647,
+      17.274
+    ],
+    "triangles": 500
+  },
+  {
+    "file": "collar-needle-lift-cam-a.stl",
+    "dimensions_mm": [
+      48.072,
+      36.765,
+      17.274
+    ],
+    "triangles": 500
+  },
+  {
+    "file": "crank-gear.stl",
+    "dimensions_mm": [
+      162.05,
+      162.05,
+      9.271
+    ],
+    "triangles": 19122
+  },
+  {
+    "file": "cylinder-48-slots-with-ribber-stop.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 33858
+  },
+  {
+    "file": "cylinder-54-slots-with-ribber-stop.stl",
+    "dimensions_mm": [
+      121.998,
+      121.992,
+      78.014
+    ],
+    "triangles": 35808
+  },
+  {
+    "file": "cylinder-60-slots-with-ribber-stop.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 40438
+  },
+  {
+    "file": "cylinder-64-slots-with-ribber-stop.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 42834
+  },
+  {
+    "file": "cylinder-72-slots-with-ribber-stop.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.043
+    ],
+    "triangles": 44970
+  },
+  {
+    "file": "cylinder-48-slots.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 31636
+  },
+  {
+    "file": "cylinder-54-slots.stl",
+    "dimensions_mm": [
+      121.998,
+      121.992,
+      78.014
+    ],
+    "triangles": 34744
+  },
+  {
+    "file": "cylinder-60-slots.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 38092
+  },
+  {
+    "file": "cylinder-64-slots.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.014
+    ],
+    "triangles": 41364
+  },
+  {
+    "file": "cylinder-72-slots.stl",
+    "dimensions_mm": [
+      121.992,
+      121.992,
+      78.043
+    ],
+    "triangles": 43472
+  },
+  {
+    "file": "ribber-stop.stl",
+    "dimensions_mm": [
+      18.745,
+      6.837,
+      25.567
+    ],
+    "triangles": 294
+  },
+  {
+    "file": "crank-handle.stl",
+    "dimensions_mm": [
+      21.928,
+      21.921,
+      63.181
+    ],
+    "triangles": 6450
+  },
+  {
+    "file": "crank-arm.stl",
+    "dimensions_mm": [
+      95.25,
+      38.1,
+      14.287
+    ],
+    "triangles": 1782
+  },
+  {
+    "file": "crank-arm-longer.stl",
+    "dimensions_mm": [
+      122.071,
+      38.1,
+      14.287
+    ],
+    "triangles": 1782
+  },
+  {
+    "file": "frame.stl",
+    "dimensions_mm": [
+      215.9,
+      190.5,
+      101.6
+    ],
+    "triangles": 7389
+  },
+  {
+    "file": "frame-template.stl",
+    "dimensions_mm": [
+      215.9,
+      190.5,
+      1.914
+    ],
+    "triangles": 4648
+  },
+  {
+    "file": "ribber-needle-direction-cam.stl",
+    "dimensions_mm": [
+      21.441,
+      31.163,
+      3.81
+    ],
+    "triangles": 316
+  },
+  {
+    "file": "ribber-tension-cam.stl",
+    "dimensions_mm": [
+      35.596,
+      25.776,
+      3.81
+    ],
+    "triangles": 352
+  },
+  {
+    "file": "ribber-dial-adjuster.stl",
+    "dimensions_mm": [
+      38.983,
+      55.287,
+      12.7
+    ],
+    "triangles": 940
+  },
+  {
+    "file": "ribber-dial-adjuster-nut.stl",
+    "dimensions_mm": [
+      9.542,
+      8.148,
+      5.08
+    ],
+    "triangles": 240
+  },
+  {
+    "file": "ribber-cylinder-dial-24.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 4000
+  },
+  {
+    "file": "ribber-cylinder-dial-30.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 5226
+  },
+  {
+    "file": "ribber-cylinder-dial-27.stl",
+    "dimensions_mm": [
+      107.941,
+      107.942,
+      11.62
+    ],
+    "triangles": 4308
+  },
+  {
+    "file": "ribber-cylinder-dial-20.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 3964
+  },
+  {
+    "file": "ribber-cylinder-dial-32.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 5418
+  },
+  {
+    "file": "ribber-cylinder-dial-36.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 5998
+  },
+  {
+    "file": "ribber-cylinder-dial-40.stl",
+    "dimensions_mm": [
+      107.95,
+      107.949,
+      11.62
+    ],
+    "triangles": 5830
+  },
+  {
+    "file": "yarn-stand-guide.stl",
+    "dimensions_mm": [
+      209.08,
+      120.624,
+      25.384
+    ],
+    "triangles": 3240
+  },
+  {
+    "file": "yarn-stand-brake-origional.stl",
+    "dimensions_mm": [
+      23.794,
+      25.908,
+      42.299
+    ],
+    "triangles": 728
+  },
+  {
+    "file": "yarn-stand-brake.stl",
+    "dimensions_mm": [
+      23.794,
+      25.908,
+      42.299
+    ],
+    "triangles": 792
+  },
+  {
+    "file": "yarn-stand-pivot.stl",
+    "dimensions_mm": [
+      25.222,
+      25.239,
+      7.683
+    ],
+    "triangles": 1044
+  },
+  {
+    "file": "yarn-stand-weight.stl",
+    "dimensions_mm": [
+      57.138,
+      41.267,
+      34.627
+    ],
+    "triangles": 3036
+  },
+  {
+    "file": "yarn-stand-counter-bracket.stl",
+    "dimensions_mm": [
+      15.875,
+      19.05,
+      22.225
+    ],
+    "triangles": 446
+  },
+  {
+    "file": "yarn-stand-counter-pivot.stl",
+    "dimensions_mm": [
+      11.112,
+      34.925,
+      22.198
+    ],
+    "triangles": 808
+  },
+  {
+    "file": "yarn-stand-sensor-bracket.stl",
+    "dimensions_mm": [
+      15.875,
+      31.75,
+      22.225
+    ],
+    "triangles": 582
+  },
+  {
+    "file": "yarn-stand-base.stl",
+    "dimensions_mm": [
+      38.1,
+      22.225,
+      31.75
+    ],
+    "triangles": 770
+  },
+  {
+    "file": "yarn-carrier-guide.stl",
+    "dimensions_mm": [
+      47.625,
+      35.454,
+      22.225
+    ],
+    "triangles": 31638
+  },
+  {
+    "file": "yarn-carrier-stem.stl",
+    "dimensions_mm": [
+      23.354,
+      78.105,
+      12.7
+    ],
+    "triangles": 688
+  },
+  {
+    "file": "yarn-carrier-base.stl",
+    "dimensions_mm": [
+      34.482,
+      14.728,
+      19.05
+    ],
+    "triangles": 822
+  },
+  {
+    "file": "counter-housing.stl",
+    "dimensions_mm": [
+      76.509,
+      70.013,
+      58.255
+    ],
+    "triangles": 281
+  },
+  {
+    "file": "frame-shorter.stl",
+    "dimensions_mm": [
+      176.795,
+      190.5,
+      101.6
+    ],
+    "triangles": 7349
+  },
+  {
+    "file": "yarn-stand-mount-separate.stl",
+    "dimensions_mm": [
+      39.105,
+      117.493,
+      12.7
+    ],
+    "triangles": 1476
+  },
+  {
+    "file": "yarn-stand-guide-split-1.stl",
+    "dimensions_mm": [
+      149.538,
+      65.824,
+      25.383
+    ],
+    "triangles": 2166
+  },
+  {
+    "file": "yarn-stand-guide-split-2.stl",
+    "dimensions_mm": [
+      70.54,
+      120.604,
+      9.525
+    ],
+    "triangles": 1022
+  }
+]
