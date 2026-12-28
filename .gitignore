@@ -8,3 +8,7 @@ node_modules/
 *.blend1
 /logs/
 /work/
+
+# Local AI configuration
+/opencode.json
+/opencode.json.backup-*
