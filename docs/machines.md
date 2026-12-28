@@ -1,0 +1,57 @@
+# What to borrow from existing machines
+
+Read with the [source index](sources.md). The entries below report model-specific evidence with its limits. A count is a slot or needle count, never a diameter. A dash means unknown in this review. The final column is engineering judgment. Start with [the reference audit](reference-audit.md) if you have the meshes.
+
+## Circular comparisons
+
+| Platform and evidence | Carrier of motion and needles | Control, yarn and ribbing | Lesson for a printed prototype |
+|---|---|---|---|
+| JeepingJohnny V2, R1–R2 | Fixed cylinder, rotating gear, collar and feeder. 48/54/60/64/72, regular Auto Knitter types reported | Opposed lifts, adjustable draw, hand manipulation, brake and heel spring, dial choices 20 through 40 in discrete counts | Learn from keyed cams and replaceable pieces. Verify shim stack and direction-change slack |
+| Erlbacher Speedster, C1–C3 | Interchangeable slotted cylinders including documented 48/60/64/72 use. Exact bore, needle SKU and cam sections unverified | Hand crank 1 to 1 or reduction option. Weights, counter, half- or same-slot dial options. Same-slot increases rib arrangements but demands setup | Standardize mount. A 72 dial reportedly serves 72 for 1×1 or 54 for 2×1 on that platform. Do not copy pairing rules to new geometry |
+| Dean and Bean 2.0, C5–C8 | Turning cylinder through cam shell, Compound 48/54/60/64/72 listed. Older Tuttle examples in historical chart | Adjustable cams, sock-weight guidance, family-specific half-count dials and fins, tappet engagement. Original cylinders on 2.0 require needle review | Rotating fabric and loads need clear space. Separate compatibility of cylinder, needle and dial. C5 reports Tuttle discontinued |
+| Legare, H1 | Cylinder and radial ribber dial, latch manipulation, chart for needle layout | Threading diagram, manual needle moves between dial and cylinder, narrowing then widening | Preserve sightlines and clearance for pick and transfer tool |
+| Auto Knitter, H2 | Cylinder plus dial and manual manipulation, exact edition dimensions unknown | Rib setup, weights and heel reversal, finishing by hand | Mechanical automation can end at a live toe. Budget for handling tools |
+| Harrison Dulex, H3 | 4¼ in (107.95 mm) and 3½ in (88.90 mm) nominal. Ordinary cylinder/dial 84/42 and 60/30. Finer 108/54 and 84/42 respectively | Same shell changeover procedure, smaller set has longer cylinder butts and shorter dial needles, matching tappet and clasp ring, sliding post and repositioned yarn guide | A real two-diameter solution. The extra needle family is a cost, and the diameter datum is not guaranteed to be a pitch circle |
+| Lonati DONNA LBE41TVE, C9 | Industrial single cylinder, four feeds, exact gauge and needle set unverified here | Per-feed electronic selection, patterns on two or four feeds, reciprocating heel/toe on one feed, dial jack options | Reuse the idea of a local selection station. Multi-feed timing and dense precision part trains are later research |
+
+**Why these comparisons matter.** The Dulex even lists 84 needles on two different sizes for different purposes. Number alone cannot recover diameter. The V2 mesh set is a directly demonstrated same-envelope alternative. The Speedster documentation supports swapping counts but does not supply a measured common OD here. A Compound label is a product family in the C5 evidence. Do not assume it means two concentric barrels, a stepped pitch diameter, dual slot sets, or a compound slider needle. Obtain an axial section, needle dimensions and product revision before copying any construction.
+
+## Can commercial machines make small socks?
+
+**The strongest direct evidence is a machine maker's actual baby pattern.** Harrison's [Dulex book, printed p. 21, PDF 12](https://www.sockknittingmachines.com/manuals/harrisonsun/Harrison2.pdf#page=12) gives a 60-slot cylinder, 30-slot dial and 3½-inch setup. It uses fine three-ply soft wool, a tight setting, 1×1 rib, a change to plain needles for heel work and redistribution for the foot. Crucially, Harrison also says a larger cylinder can be used at a very tight setting. Thus the maker both supplied a smaller physical kit and described another route. This source contains no measured finished circumference. Its historical tension advice is not a setting to force on printed cams or modern yarn.
+
+Yes for documented children's cases. C3 describes an Erlbacher user's **48 with fingering for children**, the same count with DK for thick adult socks, and **60 with fingering and ribbing for children**. C1 also discusses using 54 with lighter yarn for smaller work. C4 lists 36 or 48 Compound, light fingering, 9 rows/in, hung hems, stockinette or mock rib and sizes from three months through ten years. This is pattern-list evidence. It neither establishes newborn fit nor proves a 36 option on the current Dean and Bean. No complete paid chart or independently measured children's feet were available.
+
+C6 gives measured **tube widths**, with Cascade Heritage fingering, at three cam-band positions. On Compound 48 the end settings gave 3.75 and 3 inches. On Compound 60 they gave 4.0625 and 3.375 inches. These ranges overlap. At the middle setting on the 60, Cascade measured 3.75 inches, Opal 3.4375. That difference of 0.3125 in is about 7.94 mm in reported width. These are observations from one maker's setup, not washed-circumference guarantees or safe tension limits. The chart lacks sample variance. Even at identical settings, 48 versus 54 need not rank monotonically. Use [a matched swatch experiment](experiments.md) before designing a dedicated baby kit.
+
+No source here demonstrates that simply removing alternate needles reproduces the same dense child fabric. Equally spaced empty slots increase yarn spans. A long contiguous empty sector with continuous rotation produces a long float, not a smaller closed tube. Reciprocate a partial width for a panel, then seam it, or use a double flatbed.
+
+**Decision experiment.** Separate the question “does the loop fit the machine during formation?” from “does the fabric fit a foot after washing?” First hold the yarn, structure and active count fixed where possible and vary knitting diameter, reporting whether the same actual yarn per stitch can be achieved without excessive force. Then allow each kit its best low-force setting and compare the resulting sizing envelope. Include a ribbed or mock-rib control as a distinct structure. A tight small swatch with poor recovery is a failed solution, even if the ruler reading matches.
+
+## Straight machines
+
+| Model | Bed, pitch, count | Selection, cams, yarn and ribber evidence | Transferable design lesson |
+|---|---|---|---|
+| LK150 F1–F3, F5 | Plastic single, 6.5 mm, 150 roller-topped latch needles | Hand positioning and directional cams. Single feeder color changes, tuck, slip, plating and manual re-forming. No supported add-on ribber found | Learn route logic. A second identical bed lacks spacing, bridge and feed engineering |
+| Needle Beetle F6 | Accessory for LK family | Operator sets eight, slides tool to propagate selection across bed | A separate preselector can demonstrate repeats before electronics |
+| SK160 F4–F5, F15 | Metal, 6.5 mm, 150 | Purchaser insert directs users to Model 151 instructions with amendments. Hand preselection demonstrated. F5's punchcard characterization is unsafe to assume. SR160 not confirmed | Identify actual carriage, brackets and revision first |
+| SK860 F4–F5, F16–F17 | Metal, 6.5 mm, 150 | Optional EC1 for patterning, independent stitch choices. SR860 book checked. SR860 vs SR860N listings differ | Separate controller, carriage and mechanical interface. Suffix matters |
+| SK280 F4, F14 | Metal, 4.5 mm, 200 | 24-stitch punchcard repeat, SRP60N listed, color changer options | Dense pitch raises printed web and phase constraints |
+| SK840 F4, F14 | Metal, 4.5 mm, 200 | Electronic patterning, SRP60N listed. Bed accessory support does not prove every needle or controller shared | Separate pattern source from cam drive |
+| SK155 F4 | Metal, 9 mm, 110 | 12-stitch card, SR155 listed | More physical room, coarser fabric trials |
+| Brother KH830 / KH840 F5, F8–F9 | 4.5 mm, 200 each in library | Punchcard machines. KR830 / KR850 candidates from chart, verify connectors and sinker plate | Study accessory mounting without assuming drop-in replacement |
+| Brother KH260 F5, F7, F10 | 9 mm, 114 | Card reader, belt and selector plates, carriage separation and stitch cams, MC, tuck, skip, two feeder positions. KR260 listed | F7 shows a preselection mechanism with a separate loop-forming path. Use the service drawing to follow a single butt |
+| Artisan 63-70 F13 | Dealer mentions 7 mm manual double bed. Count unknown | No verified parts, feed or carriage diagram. A 70D label is insufficient identification | Seek a plate photo and original book before comparing costs |
+| Kniterate K2–K4 | Jack-driven industrial-style example | Carriage counts and advances jacks to choose operations | Separate jack timing from full stitch loads |
+| STOLL CMS 822 ki F11–F12 | Industrial knit-and-wear, coupled carriages, four systems, 213 cm stated working width | Controlled take-down, programmable racking and spring-transfer needle | Borrow a datum and state model, defer precision transfer trains and multiple systems |
+
+For domestic beds the main movement is the carriage crossing parallel slots. The rear mast, guide, brush, feeder and fabric weight form part of the mechanism, even when missing from a parts table. Unverified controls, carrier counts, motor kits and replacement identifiers are deliberately left open. “Electronic” here describes patterning, not guaranteed motor drive.
+
+**Two traps in the original manuals.** The SK160 supplement changes the base book's 50-per-side marking to 75 per side and explicitly directs purchasers to the 151 operating instructions. The illustrated needle pusher and tuck chart support manual preselection on the supplied setup. On the SK860, the Side lever dot selects plain knitting on B, while the corresponding LK150 dot bypasses B. F17 also puts stitch type on a separate cam lever and shows EC1 connected by a flexible cable to the moving carriage. Label controls by machine profile, function and direction. Do not clone lever icons across models.
+
+## How to study one without buying it
+
+1. Start at F2 pp. 5–6 and predict what one B, C and D needle will do in each direction. Test the prediction against pp. 18 and 20–21. Draw the required routes independently.
+2. Read F7 printed pp. 3–5 and 16 side by side. Trace the reader, selector plate and carriage cams in separate colors. Identify which setup survives a pass. Avoid importing Brother position letters into the LK exercise.
+3. Compare K2, N8 and P1 for alternative jack trains. An electromagnet can hold or release a small selector. An upstream jack and the main cam convert that state into motion. Commercial control diagrams do not specify printable tolerances.
+4. Compare [Idda](https://github.com/jonnor/idda-knitting-machine) for experimental circular fabrication, [AYAB](https://github.com/AllYarnsAreBeautiful/ayab-firmware) for a controller retrofit, and [autoknit](https://github.com/textiles-lab/autoknit) for upstream shape planning. Evaluate licences and supported hardware per revision before adopting code. None is a validated controller for these machines.

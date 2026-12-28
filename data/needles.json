@@ -1,0 +1,467 @@
+{
+  "version": "0.2",
+  "observed": "2026-12-28",
+  "source_urls": {
+    "R2": "https://3dgo.app/models/printables/355228",
+    "N3": "https://www.angoravalley.com/sockmachines/accessories.html",
+    "N4": "https://www.etsy.com/listing/4484103136/brand-new-auto-knitter-legare-needles-12",
+    "N1": "https://www.woolen.no/categories/velgmodell",
+    "N2": "https://www.sewingmachinesales.co.uk/sewingmachineparts/knitparts/lk150-knit-needles.html",
+    "F2": "https://silverviscount.co.uk/wp-content/uploads/2024/04/LK150-Instruction-Manual.pdf",
+    "F3": "https://clearwaterknits.com/?page_id=218369",
+    "F14": "https://www.woolen.no/blog/hvilken-silver-reed-strikkemaskin-skal-jeg-velge",
+    "F4": "https://lacecarriage.com/studiomachines.htm",
+    "F8": "https://knititnow.com/reference/machines/brother-kh830/",
+    "F9": "https://knititnow.com/reference/machines/brother-kh840/",
+    "F5": "https://www.poppyshop.ca/post/knitting-machines-compatible-ribbers-brother-silver-reed-charts",
+    "N5": "https://www.reddit.com/r/CircularSockMachine/comments/19doy4r/",
+    "N6": "https://www.groz-beckert.com/mm/media/en/web/pdf/Hosiery_and_Seamless_Bodysize.pdf",
+    "N7": "https://www.groz-beckert.com/mm/media/en/web/pdf/Flat_knitting.pdf"
+  },
+  "items": [
+    {
+      "id": "c7",
+      "model": "Auto Knitter / Legare regular hook · Style #7 lead",
+      "role": "Cylinder",
+      "sources": [
+        "R2",
+        "N3",
+        "N4"
+      ],
+      "basis": "retail listing",
+      "quote": "USD 50 / 100 at N3, named family only",
+      "note": "Confirm style, 12 ga designation, spring and butt. Request split pack.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "r1",
+      "model": "Auto Knitter / Legare regular hook · Style #1 lead",
+      "role": "Radial dial",
+      "sources": [
+        "R2",
+        "N3",
+        "N4"
+      ],
+      "basis": "retail listing",
+      "quote": "USD 25 / 50 at N3, named family only",
+      "note": "Ask for standard butt and working stroke. Large hook and short butt are distinct.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "lk",
+      "model": "Silver Reed LK150 · UK seller SKU 12459681",
+      "role": "Roller flatbed",
+      "sources": [
+        "N1",
+        "N2",
+        "F2",
+        "F3"
+      ],
+      "basis": "retail listing",
+      "quote": "NOK 18 bare at N1 / GBP 1.25 each at N2",
+      "note": "Woolen excludes top. Verify cap and pivot construction, buy matching tops.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "sk",
+      "model": "Silver Reed SK280 / SK840 listing",
+      "role": "Flatbed",
+      "sources": [
+        "N1",
+        "F14"
+      ],
+      "basis": "retail listing",
+      "quote": "NOK 18 each",
+      "note": "Confirm revision and retainer.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "sr",
+      "model": "SRP60N",
+      "role": "Secondary bed",
+      "sources": [
+        "N1",
+        "F14"
+      ],
+      "basis": "retail listing",
+      "quote": "NOK 18 each",
+      "note": "Measure separately even if bed pitches match.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "bulk",
+      "model": "SK155 / SK890 listing",
+      "role": "Flatbed",
+      "sources": [
+        "N1",
+        "F4"
+      ],
+      "basis": "retail listing",
+      "quote": "NOK 25 each",
+      "note": "Coarse comparison only.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "kh",
+      "model": "Brother KH830 / KH840",
+      "role": "Flatbed",
+      "sources": [
+        "F8",
+        "F9"
+      ],
+      "basis": "unresolved",
+      "quote": null,
+      "note": "Model research only. Do not generalize to KH970.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "kr",
+      "model": "Brother KR830 / KR850",
+      "role": "Secondary bed",
+      "sources": [
+        "F5"
+      ],
+      "basis": "unresolved",
+      "quote": null,
+      "note": "Independent SKUs unresolved. No cutting recommendation.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "leva",
+      "model": "Leva 58.116 T03",
+      "role": "Possible cylinder",
+      "sources": [
+        "N5"
+      ],
+      "basis": "unresolved",
+      "quote": null,
+      "note": "Community lead only. T02 separate.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "bera",
+      "model": "Bera 37.119 T01",
+      "role": "Possible dial",
+      "sources": [
+        "N5"
+      ],
+      "basis": "unresolved",
+      "quote": null,
+      "note": "Community lead only. T02 separate.",
+      "nominal_mm": {
+        "length": null,
+        "thickness": null
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "hofa",
+      "model": "Groz-Beckert Hofa-Spec. 70.34 G 0995",
+      "role": "Hosiery",
+      "sources": [
+        "N6"
+      ],
+      "basis": "catalogue example",
+      "quote": null,
+      "note": "Catalogue designation example p. 6. No Legare match inferred.",
+      "nominal_mm": {
+        "length": 70,
+        "thickness": [
+          0.34
+        ]
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "vo",
+      "model": "Groz-Beckert Vo-Spec. 112.70-62 G 01",
+      "role": "Transfer flatbed",
+      "sources": [
+        "N7"
+      ],
+      "basis": "catalogue example",
+      "quote": null,
+      "note": "Catalogue designation example p. 7. Thickness zones need drawing.",
+      "nominal_mm": {
+        "length": 112,
+        "thickness": [
+          0.7,
+          0.62
+        ]
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "vosa",
+      "model": "Groz-Beckert Vosa-Spec. 89.75-55 G 015",
+      "role": "Transfer flatbed",
+      "sources": [
+        "N7"
+      ],
+      "basis": "catalogue example",
+      "quote": null,
+      "note": "Lateral taper, drawing needed.",
+      "nominal_mm": {
+        "length": 89,
+        "thickness": [
+          0.75,
+          0.55
+        ]
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "sn",
+      "model": "Groz-Beckert SN-UM 85.150-110 G 7",
+      "role": "Compound needle and jack",
+      "sources": [
+        "N7"
+      ],
+      "basis": "catalogue example",
+      "quote": null,
+      "note": "Transfer spring, system example only.",
+      "nominal_mm": {
+        "length": 85,
+        "thickness": [
+          1.5,
+          1.1
+        ]
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    },
+    {
+      "id": "snk",
+      "model": "Groz-Beckert SNK-OL 37.20 G 11",
+      "role": "Holding and knock-over sinker",
+      "sources": [
+        "N6"
+      ],
+      "basis": "catalogue example",
+      "quote": null,
+      "note": "System part, not a needle.",
+      "nominal_mm": {
+        "length": 37,
+        "thickness": [
+          0.2
+        ]
+      },
+      "measured_mm": {
+        "length": null,
+        "shank_thickness": null,
+        "shank_height": null,
+        "butt_width": null,
+        "butt_projection": null,
+        "hook_to_butt": null,
+        "hook_opening": null,
+        "latch_sweep": null,
+        "stroke": null
+      },
+      "sample_lot": null,
+      "approved_for": []
+    }
+  ]
+}

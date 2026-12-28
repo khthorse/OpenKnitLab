@@ -1,0 +1,13 @@
+# Integrate version 0.2
+
+1. Extract into a clean staging directory. Open **OpenKnitLab/website/index.html** locally. The release requires no web server or network. Original manuals and STL files are deliberately absent.
+2. Run the [verification commands](VALIDATION.md) there. Compare with the target checkout, normally C:\workspace\OpenKnitLab. In that checkout use `git status --short` and inspect existing local changes first. Keep the original archive, existing AGENTS.md, data/assembly.raw.json and tools/extract_blender_assembly.py untouched.
+3. Merge **the contents of OpenKnitLab** into the repository root, not a nested second repository. Add paths that are absent. For a collision, compare with `git diff --no-index -- "existing path" "staged path"`. Exit 1 means differences. Merge intentionally. The 0.1 numbered chapters may be retained as an archive, with the new docs/README.md as entry. Preserve unrelated index pages and local styles.
+4. If website/index.html already serves another feature, import the entire supplied website directory under website/lab instead. Keep the internal filenames together. Update handbook tool links and the site path in the two Python scripts if you take this option. Link to the lab from the existing home page. The supplied website/calculators/index.html forwards the old entry to the new tool. Never replace unrelated calculators without review.
+5. Rebuild and test after merging. Inspect `git status --short`, `git diff --stat` and `git diff --check`. Review untracked files explicitly. No commit, push, deployment or change to the gaming PC checkout was made by this release.
+
+## Maintenance
+
+Markdown in docs and the named root documents plus data/needles.json are canonical. Edit them, then run `python tools/build_site.py` and the validation suite from this root. The Python standard library script renders the supported headings, paragraphs, tables, code, lists, relative links and figures into website/library.js and copies original SVGs. No build is needed to read the shipped site. Keep direct source links next to evidence via source IDs. Record lot and revision with every physical claim.
+
+A static host can serve the generated website directory as its site root, including under a repository subpath. The embedded chapters and catalogue use local resources. Source links require internet. Links to private engineering data templates in the online reader are shown as repository references. For a later Pages deployment publish the reviewed website tree only, excluding reference/original, raw assembly exports, personal measurements and review scratch files. Do a rights and attribution check first. No deployment configuration is required for local use.
