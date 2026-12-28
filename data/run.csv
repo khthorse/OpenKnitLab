@@ -1,0 +1,1 @@
+id,gate,date,operator,revision,kit_id,needle_lot,yarn_id,equipment,calibration,units,fixed_variables,changed_variable,level,predeclared_limit,uncertainty,safety_checks,replicate,measurement,raw_trace_path,defects,stop_reason,pass_fail_inconclusive,decision,follow_up

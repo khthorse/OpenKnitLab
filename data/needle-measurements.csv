@@ -1,0 +1,1 @@
+sample_id,candidate_id,lot,supplier,packet_code,date,operator,tool,tool_resolution_mm,check_error_mm,station_mm,length_mm,thickness_mm,height_mm,hook_opening_mm,hook_to_butt_near_mm,hook_to_butt_far_mm,butt_projection_mm,butt_width_mm,roller_od_mm,pivot_from_nose_mm,latch_open_envelope_mm,latch_closed_envelope_mm,free_bow_mm,photo_ref,notes
