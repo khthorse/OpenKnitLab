@@ -18,3 +18,9 @@ Extract the original ZIP separately. Open explorer.html in a browser and select 
 
 ## Next
 Use Blender on the gaming PC to export named objects and world transforms from the original assembly. Validate the stationary cylinder and rotating collar groups before implementing crank and needle animations.
+
+## Licensing and supporting the project
+
+Build, learn, modify and knit. You may sell knitted products made using OpenKnitLab machines and software. Please obtain written permission before commercially selling machines or kits based on protected project designs, or commercially distributing protected designs or software. Consider buying an official kit when available.
+
+See [LICENSE.md](LICENSE.md) and [NOTICE.md](NOTICE.md) for the terms and third-party attribution.
