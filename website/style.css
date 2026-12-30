@@ -20,7 +20,7 @@ h1,h2,h3{line-height:1.15;letter-spacing:-.035em;margin:0 0 .55em}h1{font-size:c
 label{display:grid;grid-template-columns:1fr minmax(92px,36%);align-items:center;gap:8px;font-weight:550;font-size:14px;margin:14px 0}
 label.wide{grid-template-columns:1fr}
 input,select{border:1px solid #aebfbf;border-radius:6px;background:white;min-width:0;width:100%;padding:9px 10px;font-variant-numeric:tabular-nums}
-input[type=number]{text-align:right}input[type=range]{padding:0;accent-color:var(--green);cursor:pointer}
+input[type=number]{text-align:right}input[type=range]{margin:0;padding:0;accent-color:var(--green);cursor:pointer}
 .hint,.note,small{color:var(--muted);font-size:14px;line-height:1.55}.hint{padding-top:15px;border-top:1px solid var(--edge);margin-top:19px}.hint p{margin:0 0 12px}
 figure{margin:0;background:#112f3b;color:#edf6eb;padding:14px 20px 18px}figure svg{width:100%;display:block;max-height:385px}figcaption{display:flex;justify-content:space-between;color:#a7c5cc}
 .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:1px;background:var(--edge);border-bottom:1px solid var(--edge)}
@@ -41,3 +41,9 @@ button:disabled{opacity:.48;cursor:default}
 .metrics{background:#fffefa;gap:0}.metric{border-right:1px solid var(--edge)}
 @media(max-width:800px){.metric:nth-child(3):last-child{grid-column:span 2}}
 @media(max-width:800px){.workspace,.docs{grid-template-columns:1fr}.bar{flex-wrap:wrap;gap:0;padding-top:12px}nav{order:3;width:100%;gap:22px}nav a{padding:14px 0 10px;font-size:14px}.badge{font-size:10px}aside{position:static;display:flex;flex-wrap:wrap;max-height:none}aside a{font-size:13px;padding:6px}.docs{gap:14px}#tabs{margin:18px 0}#tabs a{padding:7px 9px;font-size:13px}.settings{padding:17px}figure{padding:10px 6px}figcaption{padding:4px 8px;font-size:10px}.metrics{grid-template-columns:1fr 1fr}.metric{padding:12px}footer{flex-wrap:wrap;gap:8px}input,select{font-size:16px}.brand{font-size:21px}article table{min-width:490px}}
+.preferences{display:flex;align-items:center;gap:16px}
+#language{width:auto;padding:7px 10px;font-size:14px;font-weight:600;color:var(--green);cursor:pointer}
+figcaption{gap:8px;flex-wrap:wrap}
+@media(max-width:960px){.badge{display:none}}
+@media(max-width:800px){nav{justify-content:space-between;gap:6px}.bar{row-gap:6px}.row{gap:8px}}
+@media(max-width:360px){.brand{font-size:18px;gap:6px}.brand svg{width:24px}#language{font-size:13px;padding:6px 4px}.settings{padding:12px}.row button{padding:6px}}

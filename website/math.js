@@ -2,7 +2,7 @@
 const Lab = (() => {
   function check(value, name, lo=0.001, hi=100000, whole=false){
     if (!Number.isFinite(value) || value<lo || value>hi || (whole&&!Number.isInteger(value)))
-      throw RangeError(name+" must be "+(whole?"a whole number ":"")+"between "+lo+" and "+hi+".");
+      throw Object.assign(RangeError(name+" must be "+(whole?"a whole number ":"")+"between "+lo+" and "+hi+"."),{field:name,lo,hi,whole});
     return value;
   }
   const count=(n,lo=1)=>check(n,"Count",lo,2000,true);

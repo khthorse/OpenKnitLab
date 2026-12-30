@@ -1,0 +1,88 @@
+{
+  "c7": {
+    "role": "Sylinder",
+    "note": "Bekreft type, betegnelsen 12 ga, fjær og nålfot. Be om å få dele en pakke.",
+    "quote": "USD 50 for 100 hos N3, kun oppgitt familie",
+    "model": "Auto Knitter / Legare, standardkrok · mulig Style #7",
+    "basis": "butikkoppføring"
+  },
+  "r1": {
+    "role": "Radial ribbskive",
+    "note": "Spør etter standard nålfot og arbeidsslag. Stor krok og kort fot er ulike varianter.",
+    "quote": "USD 25 for 50 hos N3, kun oppgitt familie",
+    "model": "Auto Knitter / Legare, standardkrok · mulig Style #1",
+    "basis": "butikkoppføring"
+  },
+  "lk": {
+    "role": "Flatstrikkemaskin med ruller",
+    "note": "Woolen leverer uten topp. Sjekk hette og dreiepunkt og kjøp passende topper.",
+    "quote": "NOK 18 uten topp hos N1 / GBP 1,25 per stk. hos N2",
+    "model": "Silver Reed LK150 · britisk varenr. 12459681",
+    "basis": "butikkoppføring"
+  },
+  "sk": {
+    "role": "Flatstrikkemaskin",
+    "note": "Bekreft versjon og festemekanisme.",
+    "quote": "NOK 18 per stk.",
+    "model": "Silver Reed SK280 / SK840 i nettbutikken",
+    "basis": "butikkoppføring"
+  },
+  "sr": {
+    "role": "Tilleggsseng",
+    "note": "Mål separat selv om sengene har samme deling.",
+    "quote": "NOK 18 per stk.",
+    "basis": "butikkoppføring"
+  },
+  "bulk": {
+    "role": "Flatstrikkemaskin",
+    "note": "Kun til sammenligning med grov deling.",
+    "quote": "NOK 25 per stk.",
+    "model": "SK155 / SK890 i nettbutikken",
+    "basis": "butikkoppføring"
+  },
+  "kh": {
+    "role": "Flatstrikkemaskin",
+    "note": "Kun undersøkt på modellnivå. Ikke overfør til KH970.",
+    "basis": "uavklart"
+  },
+  "kr": {
+    "role": "Tilleggsseng",
+    "note": "Egne varenumre er uavklart. Ingen anbefaling om å bearbeide deler.",
+    "basis": "uavklart"
+  },
+  "leva": {
+    "role": "Mulig sylindernål",
+    "note": "Kun et tips fra brukermiljøet. T02 er en egen variant.",
+    "basis": "uavklart"
+  },
+  "bera": {
+    "role": "Mulig skivenål",
+    "note": "Kun et tips fra brukermiljøet. T02 er en egen variant.",
+    "basis": "uavklart"
+  },
+  "hofa": {
+    "role": "Strømpeproduksjon",
+    "note": "Eksempel på katalogbetegnelse på s. 6. Ingen bekreftet kobling til Legare.",
+    "basis": "katalogeksempel"
+  },
+  "vo": {
+    "role": "Flatstrikkemaskin med maskeoverføring",
+    "note": "Eksempel på katalogbetegnelse på s. 7. Tykkelsessonene må avklares med tegning.",
+    "basis": "katalogeksempel"
+  },
+  "vosa": {
+    "role": "Flatstrikkemaskin med maskeoverføring",
+    "note": "Avsmalning på siden. Tegning kreves.",
+    "basis": "katalogeksempel"
+  },
+  "sn": {
+    "role": "Sammensatt nål med skyver",
+    "note": "Overføringsfjær. Kun et systemeksempel.",
+    "basis": "katalogeksempel"
+  },
+  "snk": {
+    "role": "Holde- og avslagssøkke",
+    "note": "Dette er et søkke som inngår i systemet.",
+    "basis": "katalogeksempel"
+  }
+}
