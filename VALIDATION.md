@@ -11,6 +11,10 @@ node tools/preflight.js
 
 The optional browser pass uses Playwright and Chromium. With Playwright resolvable by Node and a local browser available, set CHROME_PATH to its executable or use the default Playwright Chromium installation. Run `node tests/browser.js`. No network requests are needed to use the workbench. The private reference audit is separate. See [reference inputs and hashes](docs/reference-audit.md).
 
+## Checking the bilingual site
+
+The browser suite checks both languages, language switching, input preservation, catalogue search, all chapter routes and localized illustrations. Run it again after changing either edition. The record below covers the original English release.
+
 ## Review on 28 December 2026
 
 | Check | Result and scope |
