@@ -11,20 +11,20 @@ const definitions={
  slot:["needles",[["slotWidth",1.1],["slotTol",0.1],["needle",0.85],["needleTol",0.03]]],
  heel:["knitting",[["span",8],["turns",2],["step",1]]]
 };
-const language=byId("language"), preference="openknitlab.language";
+const language=byId("language");
 let tools,labels,ui,pages,needles,query="";
 function setLanguage(code){
  const edition=editions[code];
  ({labels,pages,needles}=edition);
  ui=labels.ui;
- language.value=code;
- document.documentElement.lang=code;
  document.title="OpenKnitLab · "+ui.title;
  document.querySelector("nav").setAttribute("aria-label",ui.sections);
  for(const el of document.querySelectorAll("nav a")) el.textContent=ui[el.hash==="#ring"?"work":el.hash.slice(1)];
  document.querySelector(".badge").textContent=ui.offline+" · 0.2";
  document.querySelector("footer span").textContent=ui.footer;
- language.setAttribute("aria-label",ui.language);
+ const link=document.querySelector("footer a");
+ link.textContent=labels.licensing.link;
+ link.href="licensing.html#lang="+code;
  tabs.setAttribute("aria-label",ui.tabs);
  tools={};
  for(const [k,[chapter,inputs]] of Object.entries(definitions)){
@@ -219,10 +219,4 @@ function present(k,x){
  return drawing(ui.states,b,ui.bedView,H)+stats([[ui.finalParked,last.filter(o=>o.actual==="H").length],[ui.peak,max],[ui.knit,last.filter(o=>o.actual==="K").length]])+message(ui.patternKey+last.map(o=>o.loops).join(" ")+". "+(max>2?ui.overload:"")+ui.excluded,max>2);
 }
 window.addEventListener("hashchange",route);
-language.addEventListener("change",()=>{
- try{localStorage.setItem(preference,language.value)}catch{}
- setLanguage(language.value);
-});
-let initialLanguage="en";
-try{if(localStorage.getItem(preference)==="nb")initialLanguage="nb"}catch{}
-setLanguage(initialLanguage);
+bindLanguage(setLanguage);

@@ -139,10 +139,20 @@ const start=pathToFileURL(path.resolve(__dirname,"../website/index.html")).href;
       return bad;
      });failures.push(...issues);
     }
+    await page.click("footer a");
+    await page.waitForSelector("[data-copy=back]");
+    assert.equal(await page.getAttribute("html","lang"),lang);
+    assert.equal(await page.innerText("h1"),nb?"Bygg, lær og strikk":"Build, learn and knit");
+    await layout("licensing");
+    await selectLanguage(nb?"en":"nb");
+    await page.click("[data-copy=back]");
+    await page.waitForSelector("#results svg");
+    assert.equal(await page.inputValue("#language"),nb?"en":"nb");
+    await selectLanguage(lang);
     await page.goto(new URL("calculators/index.html",start).href);
     await page.waitForSelector("#results svg");
     assert.equal(await page.inputValue("#language"),lang);
-    console.log(width,lang,"9 tools, catalogue, 18 chapters, legacy entry");
+    console.log(width,lang,"9 tools, catalogue, 18 chapters, licensing, legacy entry");
    }
    await page.close();
   }

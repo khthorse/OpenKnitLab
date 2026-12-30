@@ -345,5 +345,18 @@
     "Heel sites": "Heel sites",
     "Sites parked per edge": "Sites parked per edge",
     "Pass": "Pass"
+  },
+  "licensing": {
+    "link": "Licensing & commercial use",
+    "back": "Back to OpenKnitLab",
+    "title": "Build, learn and knit",
+    "intro": "Build your own machine, learn from the designs, improve them and share eligible modifications. You are welcome to sell knitted products made using OpenKnitLab machines and software.",
+    "commercial": "Commercial machines and kits",
+    "permission": "Please obtain written permission before commercially selling machines, kits or parts based on protected OpenKnitLab designs, or commercially distributing protected project designs or software.",
+    "support": "Want to support the project? Consider buying an official OpenKnitLab kit when available.",
+    "contact": "Contact the project owner",
+    "full": "Full license",
+    "credits": "Third-party attribution",
+    "notice": "Third-party materials retain their original terms. Copyright © 2026 Kim Thorsen. Experimental engineering project; no safety certification."
   }
 }

@@ -345,5 +345,18 @@
     "Heel sites": "Hælnåler",
     "Sites parked per edge": "Hvilende nåler per kant",
     "Pass": "Passering"
+  },
+  "licensing": {
+    "link": "Lisens og kommersiell bruk",
+    "back": "Tilbake til OpenKnitLab",
+    "title": "Bygg, lær og strikk",
+    "intro": "Bygg din egen maskin, lær av konstruksjonene, forbedre dem og del endringer som vilkårene tillater. Du kan gjerne selge strikkevarer laget med maskiner og programvare fra OpenKnitLab.",
+    "commercial": "Kommersielt salg av maskiner og byggesett",
+    "permission": "Be om skriftlig tillatelse før du selger maskiner, byggesett eller deler basert på vernede OpenKnitLab-konstruksjoner kommersielt, eller distribuerer vernede konstruksjoner eller programvare fra prosjektet kommersielt.",
+    "support": "Vil du støtte prosjektet? Vurder å kjøpe et offisielt OpenKnitLab-byggesett når det blir tilgjengelig.",
+    "contact": "Kontakt prosjekteieren",
+    "full": "Hele lisensen",
+    "credits": "Kreditering av tredjeparter",
+    "notice": "Opprinnelige vilkår gjelder fortsatt for materiale fra tredjeparter. Opphavsrett © 2026 Kim Thorsen. Dette er et eksperimentelt teknisk prosjekt uten sikkerhetssertifisering."
   }
 }
